@@ -1,0 +1,15 @@
+/build/
+*.o
+*.d
+
+/before.json
+/after.json
+/end.json
+/report.json
+/report.csv
+
+.mini-nmap-*/
+
+*.swp
+*.swo
+*~
